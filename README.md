@@ -18,6 +18,8 @@ Tentan har max 20poäng och betygsgränserna är
 
 Blir du godkänd på tentamen är du behörig i Programmering 1 (behörigheten gäller bara för NBI/Handelsakademin).
 
-Länken till tentamen är XXX 
+Länken till tentamen är [https://auth.dugga.com/attendcode?next=%2Fsv%2Fexam%2Fupdate%2F750280%2Fquestion%2Fcreate%2F](https://auth.dugga.com/attendcode?next=%2Fsv%2Fexam%2Fupdate%2F750280%2Fquestion%2Fcreate%2F)
+
+Ange deltagarkod `V64Z-GK2Z-A7BA`
 
 
