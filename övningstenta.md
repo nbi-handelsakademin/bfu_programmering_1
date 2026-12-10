@@ -14,8 +14,11 @@ else:
 ```
 
 a) Liten
+
 b) Stor
+
 c) 7
+
 d) Ingenting
 
 ## 2. Vad skrivs ut? (2p)
@@ -31,9 +34,13 @@ else:
     print("Noll")
 ```
 
+
 a) Positivt
+
 b) Negativt
+
 c) Noll
+
 d) 0
 
 ## 3. Vad gör den här koden? (2p)
@@ -49,8 +56,11 @@ d) 0
 ```
 
 a) Skapar ett stapeldiagram med talen 0 till 9 och deras kvadrater.
+
 b) Skapar ett linjediagram över talen 0 till 9 och deras kvadrater, med titeln ”Plot” och axelrubrikerna ”x” och ”y”.
+
 c) Skriver ut kvadraterna av talen 0 till 9 i konsolen.
+
 d) Skapar ett linjediagram där y-värdena är talen 0 till 9 och x-värdena är deras kvadrater.
 
 ## 4. Fyll i rutan (2p)
@@ -128,8 +138,11 @@ print(text[1:4])
 ```
 
 a) Pyt
+
 b) yth
+
 c) ytho
+
 d) Python
 
 ## 7. Vad skrivs ut? (2p)
@@ -144,8 +157,11 @@ print(tal)
 ```
 
 a) [4, 7, 2, 9, 4]
+
 b) [4, 9, 2, 9, 4]
+
 c) [4, 9, 2, 9, 7]
+
 d) [4, 9, 4, 9]
 
 ## 8. Vad skrivs ut? (2p)
@@ -158,8 +174,11 @@ print(resultat)
 ```
 
 a) [1, 4, 7]
+
 b) [7, 10, 13]
+
 c) [4, 10]
+
 d) [1, 4, 7, 10, 13]
 
 ## 9. Vad skrivs ut? (2p)
@@ -176,8 +195,11 @@ print(kod)
 ```
 
 a) ...---...
+
 b) ---...---
+
 c) ...-.-
+
 d) SOS
 
 ## 10. Vad skrivs ut? (2p)
@@ -191,6 +213,9 @@ except ValueError:
 ```
 
 a) hej
+
 b) 0
+
 c) Ogiltigt tal
+
 d) Programmet kraschar utan att skriva ut något
