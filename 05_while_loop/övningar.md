@@ -25,3 +25,13 @@ Be användaren skriva in ett tal. Fortsätt fråga efter tal så länge använda
 ## Uppgift 5 – räkna ihop tal
 
 Skriv ett program som ber användaren skriva in tal. Programmet ska fortsätta tills användaren skriver skriver "N". När programmet avslutas ska det skriva ut summan av talen.
+
+| glosa         |     |
+| ------------- | --- |
+| `while`       |     |
+| villkor       |     |
+| iteration     |     |
+| infinite loop |     |
+| counter       |     |
+| `break`       |     |
+| `continue`    |     |

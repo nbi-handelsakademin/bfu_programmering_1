@@ -30,4 +30,14 @@ Exempel om användaren skriver `3`:
 ...
 ```
 
-
+| glosa         | betydelse |
+| ------------- | --------- |
+| `for`         |           |
+| loop variabel |           |
+| sekvens       |           |
+| iteration     |           |
+| `range()`     |           |
+| `break`       |           |
+| `continue`    |           |
+| zip           |           |
+| nästlad loop  |           |
