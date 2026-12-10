@@ -27,27 +27,3 @@ Tips:
 import random as rnd
 dice = rnd.randint(1,6)
 ```
-
-## Glosor
-
-Skriv ned dessa glosor i exempelvis en spreadsheet som google sheets eller excel. Skriv också ned kort betydelsen. Se till att det är dina egna ord och inte kopierat från exempelvis AI.
-
-| Glosa              | Betydelse |
-| ------------------ | --------- |
-| if                 |           |
-| True               |           |
-| False              |           |
-| else               |           |
-| elif               |           |
-| python             |           |
-| jämförelseoperator |           |
-| ==                 |           |
-| >=                 |           |
-| >                  |           |
-| <                  |           |
-| <=                 |           |
-| and                |           |
-| or                 |           |
-| not                |           |
-| indentering        |           |
-| kolon :            |           |
