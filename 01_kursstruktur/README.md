@@ -1,14 +1,7 @@
 # Kursstruktur
 
-TODO:
-
-- studietips whiteboard
-- gå igenom repo
-
-**video om kursstruktur**
-
-<a href="" target="_blank">
-  <img src="https://github.com/kokchun/assets/blob/main/programmering1_colab/course_structure.png?raw=true" alt="kursstrukturen" width="600">
+<a href="https://youtu.be/JND0fwiPQDc" target="_blank">
+  <img src="https://github.com/kokchun/assets/blob/main/programmering1_colab/bfu_kursstruktur.png?raw=true" alt="kursstrukturen" width="600">
 </a>
 
 All kursmaterial finns i det här githubrepot. Kursmaterialet är designat för självstudier, där du har videor, kodmaterial, övningar och extramaterial att läsa.
@@ -18,6 +11,7 @@ All kursmaterial finns i det här githubrepot. Kursmaterialet är designat för 
 | video           | en länk till en youtubevideo                          | README under varje avsnitt     |
 | kod i notebook  | jupyter notebooks med kod och dokumentation           | .ipynb-fil under varje avsnitt |
 | övning          | övningsfil med flera övningar till respektive avsnitt | övning.md under varje avsnitt  |
+| övningstenta    | gör denna innan du gör riktiga tentan                 | sista filen i roten            |
 
 ## Studietips
 
